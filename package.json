@@ -1,9 +1,17 @@
 {
   "name": "webhookshield",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "Unified, zero-dependency, edge-compatible webhook signature verification library for Node.js and TypeScript. Supports Stripe, GitHub, Clerk, Shopify, Lemon Squeezy, and Resend.",
   "main": "src/index.js",
   "types": "index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ezeko/webhookshield.git"
+  },
+  "homepage": "https://github.com/Ezeko/webhookshield#readme",
+  "bugs": {
+    "url": "https://github.com/Ezeko/webhookshield/issues"
+  },
   "files": [
     "src",
     "index.d.ts",
